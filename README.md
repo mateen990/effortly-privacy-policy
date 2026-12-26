@@ -1,0 +1,1 @@
+# effortly-privacy-policy
